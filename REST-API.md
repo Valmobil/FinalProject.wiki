@@ -1,4 +1,4 @@
-| Entity | **GET** | **GETALL/filter** | **POST** | **PUT** | **DELETE** |
+| Entity | **GET** | **filter** | **POST** | **PUT** | **DELETE** |
 | --- | --- | --- | --- | --- | --- |
 | User |  api/users/test  |   `api/users/{id}`  |  | `api/users/JSON{<User>}` |  |
 | Car | `/cars/{id}` | `/cars` | `/cars/{id}` | `/cars/{id}` | `/cars/{id}` |
