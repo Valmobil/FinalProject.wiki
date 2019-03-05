@@ -1,3 +1,6 @@
+Please set next indents:
+Files -> Settings -> Code Style
+
 ## Java
 
 ### Tabs and Indents
