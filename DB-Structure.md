@@ -17,13 +17,16 @@ Car
 Trip
   private long tripId;
   @JoinColumn(name = "user_id") - passenger/driver/creator
-  @JoinColumn(name = "user_id")
   @JoinColumn(name = "car_id")
   private String tripDateTime;
-  private String tripFrom;
-  private String tripTo;
-  private String tripListMiddlePoints;
+  @JoinColumn(name = "destination_id") tripFrom;
+  @JoinColumn(name = "destination_id") tripTo;
+  private List<Point> tripListMiddlePoints;
   private List<User> tripUsers - passengers
+
+MiddlePoint
+  private long middlePointId;
+  @JoinColumn(name = "trip_id")
 
 Passenger
   private long passengerId;
@@ -39,3 +42,9 @@ Feedback
   private long messageId;
   @JoinColumn(name = "passengerid")
   private String messageText;
+
+Point
+  private long pointId;
+  private String pointUSName;
+  private String pointRUName;
+  private String pointUKName;
