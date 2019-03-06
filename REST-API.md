@@ -1,12 +1,12 @@
 | Entity | **GET** | **filter** | **POST** | **PUT** | **DELETE** |
 | --- | --- | --- | --- | --- | --- |
-| User |  api/users/test  |     | `api/users/{id}`; `api/users/login(body: JSON{<User>})`|  |  |
-| Car | `/cars/{id}` | `/cars` | `/cars/{id}` | `/cars/{id}` | `/cars/{id}` |
-| Passenger | `/passengers/{id}` | `/passengers` | `/passengers/{id}` | `/passengers/{id}` | `/passengers/{id}` |
-| Trip | `/trips/{id}` | `/trip` | `/trip/{id}` | `/trip/{id}` | `/trip/{id}` |
-| Message | `/messages/{id}` | `/messages` | `/messages/{id}` | `/messages/{id}` | `/messages/{id}` |
-| Feedback | `/feedbacks/{id}` | `/feedbacks` | `/feedbacks/{id}` | `/feedbacks/{id}` | `/feedbacks/{id}` |
-
+| User |  api/users/test  |    | `api/users/{id}`; `api/users/login{<Login>})`| `api/users/{<User>})` |  |
+| Car | api/cars/test |  | `api/cars/{id}` | `api/cars/{<Car>}` |  |
+| Passenger | `api/passengers/test` |  | `api/passengers/{id}` | `api/passengers/{<Passenger>}` |  |
+| Trip | `api/trips/test` | `api/trip` | `api/trip/{id}` | `api/trip/{id}` | `api/trip/{id}` |
+| Message | `api/messages/test` | `/messages` | `api/messages/{id}` | `api/messages/{<message>}` | `api/messages/{id}` |
+| Feedback | `api/feedbacks/test` |  | `api/feedbacks/{id}` | `apifeedbacks/{<feedback>}` | `api/feedbacks/{id}` |
+| Destination | `api/destination/test | `api/destination/ | `api/destination/ | `api/destination/<destination>` |  |
 
 
 
