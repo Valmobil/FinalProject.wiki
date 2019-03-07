@@ -19,19 +19,20 @@ Trip
   @JoinColumn(name = "user_id") - passenger/driver/creator
   @JoinColumn(name = "car_id")
   private String tripDateTime;
-  @JoinColumn(name = "destination_id") tripFrom;
-  @JoinColumn(name = "destination_id") tripTo;
-  private List<Point> tripListMiddlePoints;
+  private List<TripPoint> tripTripPoints
   private List<User> tripUsers - passengers
 
-MiddlePoint
-  private long middlePointId;
+TripPoint
+  private long tripPointId;
   @JoinColumn(name = "trip_id")
+  private int tripPointSequence 
+  @JoinColumn(name = "point_id") tripPointPoint;
 
 Passenger
   private long passengerId;
   @JoinColumn(name = "trip_id")
   @JoinColumn(name = "user_id")
+
 
 Message
   private long messageId;
