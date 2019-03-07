@@ -14,6 +14,12 @@ Car
   private String carPhoto;
   @JoinColumn(name = "user_id")
 
+Point
+  private long pointId;
+  private String pointUSName;
+  private String pointRUName;
+  private String pointUKName;
+
 Trip
   private long tripId;
   @JoinColumn(name = "user_id") - passenger/driver/creator
@@ -25,27 +31,23 @@ Trip
 TripPoint
   private long tripPointId;
   @JoinColumn(name = "trip_id")
-  private int tripPointSequence 
+  private int tripPointSequence;
   @JoinColumn(name = "point_id") tripPointPoint;
 
-Passenger
+TripPassenger
   private long passengerId;
   @JoinColumn(name = "trip_id")
   @JoinColumn(name = "user_id")
 
 
-Message
+TripMessage
   private long messageId;
-  @JoinColumn(name = "passengerid")
+  @JoinColumn(name = "tripPassenger_id")
   private String messageText;
 
 Feedback
-  private long messageId;
-  @JoinColumn(name = "passengerid")
+  private long feedbackId;
+  @JoinColumn(name = "trip_id")
+  @JoinColumn(name = "tripPassenger_id")
   private String messageText;
 
-Point
-  private long pointId;
-  private String pointUSName;
-  private String pointRUName;
-  private String pointUKName;
