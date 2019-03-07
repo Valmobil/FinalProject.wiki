@@ -1,7 +1,8 @@
 * User
 * Car
-* Trip
 * Point
-* Passenger
-* Message
+* Trip
+* TripPoint
+* TripPassenger
+* TripMessage
 * Feedback
