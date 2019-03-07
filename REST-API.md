@@ -1,6 +1,6 @@
 | Entity | **GET** | **filter** | **POST** | **PUT** | **DELETE** |
 | --- | --- | --- | --- | --- | --- |
-| User |    |    |`api/users/{<User>})` | `api/users/{id}`; `api/users/login{<Login>})` |  |
+| User |    | `api/users/login`   |`api/users/{<User>})` | `api/users/{id}`;  |  |
 | Car |  |  | `api/cars/{id}` | `api/cars/{id}`|  `api/cars/{<Car>}` |
 | Passenger |  |  | `api/passengers/{id}` | `api/passengers/{id}` | `api/passengers/{<Passenger>}` |
 | Trip |  |  | `api/trip/{id}` | `api/trip/{id}` | `api/trip/{<Trip>}` |
