@@ -1,15 +1,15 @@
 Please clone the project from Git.
 
 BackEnd:
-During clonning, agree to create Maven project.
-Wait while Maven download dependencies.
+During clonning, agree to create Maven project.<br>
+Wait while Maven download dependencies.<br>
 Run: App.java
 
-Frontend:
-Start in terminal: 
-cd src
-cd frontend
-npm -i
-Wait while Node download libraries and index them.
-npm run start-js
+Frontend:<br>
+Start in terminal:<br> 
+cd src<br>
+cd frontend<br>
+npm -i<br>
+Wait while Node download libraries and index them.<br>
+npm run start-js<br>
 
