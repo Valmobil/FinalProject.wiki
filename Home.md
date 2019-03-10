@@ -1,4 +1,4 @@
-<a href="https://github.com/Valmobil/FinalProject/wiki/How-to-Run-App">How to start AppСущности</a>
+<a href="https://github.com/Valmobil/FinalProject/wiki/How-to-Run-App">How to start App</a>
 
 <h2> Project documentation </h2>
 1. <a href="https://github.com/Valmobil/FinalProject/wiki/Entities-List">Сущности</a>
