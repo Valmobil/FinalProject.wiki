@@ -3,7 +3,7 @@ Please clone the project from Git.
 BackEnd:
 During clonning, agree to create Maven project.
 Wait while Maven download dependencies.
-Run: 
+Run: App.java
 
 Frontend:
 Start in terminal: 
