@@ -1,7 +1,7 @@
 Please clone the project from Git.
 
 BackEnd:
-During conning, agree to create Maven project.
+During clonning, agree to create Maven project.
 Wait while Maven download dependencies.
 Run: 
 
