@@ -1,11 +1,11 @@
 Please clone the project from Git.
 
-BackEnd:
+<h3>BackEnd:</h3><br>
 During clonning, agree to create Maven project.<br>
 Wait while Maven download dependencies.<br>
 Run: App.java
 
-Frontend:<br>
+<h3>Frontend:</h3><br>
 Start in terminal:<br> 
 cd src<br>
 cd frontend<br>
