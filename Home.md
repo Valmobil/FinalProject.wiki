@@ -1,5 +1,3 @@
-<a href="https://github.com/Valmobil/FinalProject/wiki/How-to-Run-App">How to start App</a>
-
 <h2> Project documentation </h2>
 1. <a href="https://github.com/Valmobil/FinalProject/wiki/Entities-List">Сущности</a><br>
 2. Связи<br>
@@ -8,3 +6,4 @@
 5. <a href="https://github.com/Valmobil/FinalProject/wiki/Pages-(UI)-Flow">UI Flow</a><br>
 ------<br>
 6. <a href="https://github.com/Valmobil/FinalProject/wiki/Code-Style">Code Style</a><br>
+7. <a href="https://github.com/Valmobil/FinalProject/wiki/How-to-Run-App">How to start App</a>
