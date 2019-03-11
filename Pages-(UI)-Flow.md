@@ -1,11 +1,14 @@
 List of Screens
 01 - Login
 02 - Register
-03 - Restore Password
+03 - Restore Password (new pass and confirm)
+08 - Restore Password (ask email and send token)
 04 - Create Trip
 05 - Trips History
 06 - User Profile Edit
 07 - Your Feedback
+09 - Trip Main Screen
+10 - User Profile Pre-Moderation (admin) 
 
 Typical steps for each Screen creation:
    00 - Create form Structure - 3 point
