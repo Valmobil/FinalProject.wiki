@@ -3,7 +3,7 @@ Draft of application UI:
  
 
 
-List of Screens
+## List of Screens
 01 - Login - user can login using social networks or mobile phone/e-Mail and password
 02 - Restore Password - user can enter old and set new password
 03 - Restore Password Send e-MAil - user can fill email and send link for password restoration
