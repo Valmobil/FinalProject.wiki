@@ -4,7 +4,7 @@
 ## List of Screens
 * 01 - Login - user can login using social networks or mobile phone/e-Mail and password
 * 02 - Restore Password - user can enter old and set new password
-* 03 - Restore Password Send e-MAil - user can fill email and send link for password restoration
+* 03 - Restore Password Send e-Mail - user can fill email and send link for password restoration
 * 06 - User Profile Edit - user have to fill user profile & car profile in case of driver
 * 11 - Select Role or Quick Trip - user can select role Passenger or Driver, or start Quick trip
 * 04 - Create Trip - user can create new trip for now or for future
