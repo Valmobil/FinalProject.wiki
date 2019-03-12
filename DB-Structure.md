@@ -33,7 +33,7 @@
   * @JoinColumn(name = "trip_id")
   * private int tripPointSequence;
   * @JoinColumn(name = "point_id") tripPointPoint;
-
+***
 ### TripPassenger
   * private long passengerId;
   * @JoinColumn(name = "trip_id")
