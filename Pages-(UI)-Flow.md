@@ -1,21 +1,21 @@
 ## Draft of application UI: 
-<a href="https://docs.google.com/presentation/d/1NHZFM_gH1MmTzKL1uNgiKreKDDSLkkJxbhC5vwVQWK0/edit?usp=sharing"> Screens drafts </a> <br> 
+<a href="https://docs.google.com/presentation/d/1NHZFM_gH1MmTzKL1uNgiKreKDDSLkkJxbhC5vwVQWK0/edit?usp=sharing"> Screens draft </a> <br> 
  
 
 
 ## List of Screens
-01 - Login - user can login using social networks or mobile phone/e-Mail and password
-02 - Restore Password - user can enter old and set new password
-03 - Restore Password Send e-MAil - user can fill email and send link for password restoration
-11 - Select Role or Quick Trip - user can select role Passenger or Driver, or start Quick trip
-04 - Create Trip - user can create new trip for now or for future
-05 - Trips History - user can view, edit, copy or delete own trips 
-06 - User Profile Edit - user have to fill user profile & car profile in case of driver
-09 - Trip Main Screen - user can see the trip and driver/passengers contacts 
-07 - Your Feedback - user can fill feedback on driver/passengers
-08 - New Quick Point - user can fill 5 the favorite destination points
+* 01 - Login - user can login using social networks or mobile phone/e-Mail and password
+* 02 - Restore Password - user can enter old and set new password
+* 03 - Restore Password Send e-MAil - user can fill email and send link for password restoration
+* 11 - Select Role or Quick Trip - user can select role Passenger or Driver, or start Quick trip
+* 04 - Create Trip - user can create new trip for now or for future
+* 05 - Trips History - user can view, edit, copy or delete own trips 
+* 06 - User Profile Edit - user have to fill user profile & car profile in case of driver
+* 09 - Trip Main Screen - user can see the trip and driver/passengers contacts 
+* 07 - Your Feedback - user can fill feedback on driver/passengers
+* 08 - New Quick Point - user can fill 5 the favorite destination points
 
-10 - User Profile Pre-Moderation (admin) - moderator can review profile and approve or send comments by e-Mail
+* 10 - User Profile Pre-Moderation (admin) - moderator can review profile and approve or send comments by e-Mail
 
 Typical steps for each Screen creation:
    00 - Create form Structure - 3 point
