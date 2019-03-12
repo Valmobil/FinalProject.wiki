@@ -21,7 +21,7 @@
 *    00 - Create form Structure - 3 point
 *    01 - React form Creation - 15 points
 *    02 - Link to Redux  - 3 point
-*    03 - Create Entity User & Car - 2 pint
+*    03 - Create Respective Entity - 2 pint
 *    04 - Create Service/Controller/Repository 3 points
 *    05 - Create link between Front and Back - 5 points
 *    06 - FrontEnd Test - 1 point
