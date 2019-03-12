@@ -1,5 +1,5 @@
 ## Draft of application UI: 
-<a href="https://docs.google.com/presentation/d/1NHZFM_gH1MmTzKL1uNgiKreKDDSLkkJxbhC5vwVQWK0/edit?usp=sharing"> Screens draft </a> <br> 
+<a href="https://docs.google.com/presentation/d/1NHZFM_gH1MmTzKL1uNgiKreKDDSLkkJxbhC5vwVQWK0/edit?usp=sharing"> Screens draft - presentation of Google Documents </a> <br> 
  
 ## List of Screens
 * 01 - Login - user can login using social networks or mobile phone/e-Mail and password
