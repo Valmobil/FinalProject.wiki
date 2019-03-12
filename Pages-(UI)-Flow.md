@@ -1,5 +1,5 @@
 Draft of application UI: 
-<a href="https://docs.google.com/presentation/d/1NHZFM_gH1MmTzKL1uNgiKreKDDSLkkJxbhC5vwVQWK0/edit?usp=sharing" />
+<a href="https://docs.google.com/presentation/d/1NHZFM_gH1MmTzKL1uNgiKreKDDSLkkJxbhC5vwVQWK0/edit?usp=sharing"> Screens drafts </a> <br> 
  
 
 
