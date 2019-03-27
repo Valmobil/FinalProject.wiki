@@ -11,7 +11,6 @@
 * 05 - Trips History - user can view, edit, copy or delete own trips 
 * 09 - Trip Main Screen - user can see the trip and driver/passengers contacts 
 * 07 - Your Feedback - user can fill feedback on driver/passengers
-* 08 - New Quick Point - user can fill 5 the favorite destination points
 * 10 - User Profile Pre-Moderation (admin) - moderator can review profile and approve or send comments by e-Mail
 
 ## Typical steps for each Screen creation:
