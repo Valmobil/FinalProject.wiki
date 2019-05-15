@@ -8,3 +8,4 @@
 6. <a href="https://github.com/Valmobil/FinalProject/wiki/Code-Style">Code Style</a><br>
 7. <a href="https://github.com/Valmobil/FinalProject/wiki/How-to-Run-App">How to start App</a><br>
 8. <a href="https://docs.google.com/spreadsheets/d/1XPBCpgN-qZ7nYXPHSMjRBv0UlsJeAESv4B-79FRE-UE/edit?usp=sharing">Test cases check list</a>
+9. <a hgef="https://docs.google.com/document/d/1_QzCgqsKRIQZ6HNeXzwA_wIdOHuIcIvw0atIuj9P2L8/edit?usp=sharing">Useful documentation</a><br>
